@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahesh Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <h2>🍽️ Mahesh Food Ordering</h2>
+      <a href="#cart">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">FRESH • TASTY • DELIVERED</p>
+      <h1>Your favourite food,<br>just a click away.</h1>
+      <p>Choose your meal, add it to your cart and place your order.</p>
+      <a class="button" href="#menu">Explore Menu</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu" class="menu-section">
+      <p class="eyebrow">MADE WITH LOVE</p>
+      <h2>Our Popular Menu</h2>
+      <p class="section-intro">Pick something delicious today.</p>
+      <div class="food-grid">
+        <article class="food-card"><div class="food-emoji">🍕</div><div class="food-info"><h3>Cheese Pizza</h3><p>Classic cheesy pizza.</p><div class="food-bottom"><strong>₹199</strong><button onclick="addToCart('Cheese Pizza',199)">Add to cart</button></div></div></article>
+        <article class="food-card"><div class="food-emoji">🍔</div><div class="food-info"><h3>Veg Burger</h3><p>Fresh and tasty burger.</p><div class="food-bottom"><strong>₹99</strong><button onclick="addToCart('Veg Burger',99)">Add to cart</button></div></div></article>
+        <article class="food-card"><div class="food-emoji">🍗</div><div class="food-info"><h3>Chicken Biryani</h3><p>Flavourful dum biryani.</p><div class="food-bottom"><strong>₹180</strong><button onclick="addToCart('Chicken Biryani',180)">Add to cart</button></div></div></article>
+        <article class="food-card"><div class="food-emoji">🥪</div><div class="food-info"><h3>Sandwich</h3><p>Toasted and delicious.</p><div class="food-bottom"><strong>₹80</strong><button onclick="addToCart('Sandwich',80)">Add to cart</button></div></div></article>
+        <article class="food-card"><div class="food-emoji">🍟</div><div class="food-info"><h3>French Fries</h3><p>Crispy golden fries.</p><div class="food-bottom"><strong>₹70</strong><button onclick="addToCart('French Fries',70)">Add to cart</button></div></div></article>
+        <article class="food-card"><div class="food-emoji">🥤</div><div class="food-info"><h3>Cold Drink</h3><p>Chilled refreshing drink.</p><div class="food-bottom"><strong>₹40</strong><button onclick="addToCart('Cold Drink',40)">Add to cart</button></div></div></article>
+      </div>
+    </section>
+
+    <section id="cart" class="cart-section">
+      <h2>🛒 Your Cart</h2>
+      <div id="cart-items"><p class="empty-cart">Your cart is empty. Add some food!</p></div>
+      <div class="cart-total"><span>Total:</span><strong id="cart-total">₹0</strong></div>
+    </section>
+
+    <section class="customer-section">
+      <h2>📍 Customer & Delivery Details</h2>
+      <p class="section-intro">Enter your details before placing the order.</p>
+      <form id="order-form" onsubmit="placeOrder(event)">
+        <label for="customer-name">Full name</label>
+        <input id="customer-name" name="customerName" type="text" placeholder="Enter your name" required maxlength="60">
+        <label for="customer-phone">Mobile number</label>
+        <input id="customer-phone" name="customerPhone" type="tel" placeholder="10-digit mobile number" required inputmode="numeric" pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number">
+        <label for="customer-address">Delivery address</label>
+        <textarea id="customer-address" name="customerAddress" rows="3" placeholder="House number, street, area, city and PIN code" required maxlength="300"></textarea>
+        <button id="place-order-button" class="checkout-button" type="submit">Place Order on WhatsApp</button>
+        <p class="form-note">Your order details will be prepared in WhatsApp. Review and press Send there to submit the order.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Mahesh Food Ordering. Demo website.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

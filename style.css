@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:#252525;background:#fffaf4}
+.hero{min-height:390px;color:white;background:linear-gradient(120deg,#7b241c,#e45b26)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 8%}
+nav h2{margin:0;font-size:22px}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.hero-content{max-width:850px;padding:42px 8% 65px}
+.eyebrow{letter-spacing:2px;font-size:12px;font-weight:bold;color:#f5a623}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:12px 0}
+.hero-content>p:not(.eyebrow){font-size:17px;line-height:1.6}
+.button{display:inline-block;margin-top:15px;padding:13px 22px;background:#fff;color:#a33120;border-radius:8px;text-decoration:none;font-weight:bold}
+.menu-section{padding:55px 8%;text-align:center}
+.menu-section h2,.cart-section h2,.customer-section h2{font-size:32px;margin:8px 0}
+.section-intro{color:#777;margin-bottom:25px}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:left}
+.food-card{overflow:hidden;background:white;border-radius:14px;box-shadow:0 5px 20px #5a2b1412;border:1px solid #f1e6dc}
+.food-emoji{min-height:145px;display:grid;place-items:center;background:#ffead8;font-size:76px}
+.food-info{padding:18px}
+.food-info h3{margin:0 0 7px}
+.food-info p{color:#777;margin:0 0 18px}
+.food-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.food-bottom strong{font-size:20px;color:#a33120}
+button{border:0;border-radius:7px;padding:10px 14px;background:#a33120;color:white;font-weight:bold;cursor:pointer}
+button:hover,.button:hover{opacity:.88}
+.cart-section,.customer-section{max-width:850px;margin:10px auto 35px;padding:28px;background:white;border:1px solid #f1e6dc;border-radius:14px;box-shadow:0 5px 20px #5a2b1412}
+.cart-section h2,.customer-section h2{text-align:center}
+.empty-cart{text-align:center;color:#777;padding:18px}
+.cart-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #eee}
+.cart-name{font-weight:bold}
+.cart-controls{display:flex;align-items:center;gap:10px}
+.cart-controls button{min-width:32px;padding:6px 10px}
+.cart-total{display:flex;justify-content:space-between;font-size:21px;padding:20px 0}
+.cart-total strong{color:#a33120}
+.customer-section form{display:flex;flex-direction:column;gap:10px}
+.customer-section label{font-weight:bold;margin-top:8px}
+.customer-section input,.customer-section textarea{width:100%;padding:13px;border:1px solid #d8d0c9;border-radius:8px;font:inherit;background:#fff}
+.customer-section input:focus,.customer-section textarea:focus{outline:2px solid #e7a18b;border-color:#a33120}
+.checkout-button{width:100%;padding:14px;font-size:16px;margin-top:12px}
+.form-note{font-size:13px;color:#777;line-height:1.5;text-align:center}
+footer{text-align:center;padding:22px;background:#281b18;color:white}
+@media(max-width:700px){
+ nav{padding:18px 5%}nav h2{font-size:18px}
+ .hero-content,.menu-section{padding-left:5%;padding-right:5%}
+ .food-grid{grid-template-columns:1fr}.hero{min-height:350px}
+ .cart-section,.customer-section{margin:10px 5% 30px;padding:18px}
+ .cart-row{align-items:flex-start;flex-direction:column}
+}
